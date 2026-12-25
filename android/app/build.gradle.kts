@@ -28,6 +28,14 @@ android {
     }
 }
 
+configurations.configureEach {
+    resolutionStrategy.force(
+        "androidx.core:core:1.15.0",
+        "androidx.core:core-ktx:1.15.0",
+        "androidx.mediarouter:mediarouter:1.8.0"
+    )
+}
+
 dependencies {
     implementation("androidx.core:core-ktx:1.15.0")
     implementation("androidx.appcompat:appcompat:1.7.0")
